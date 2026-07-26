@@ -30,10 +30,6 @@ def newAccount(): # To insert data
 
 #newAccount()
 
-
-    
-
-
 def deposit():
     accountNumber = int(input("enter the account number: "))
     password = input("Enter the password: ")
