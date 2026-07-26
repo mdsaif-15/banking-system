@@ -26,7 +26,7 @@ def newAccount(): # To insert data
 
     mydb.commit()
     
-    print("Data inserted successfully!")
+    print("Account created successfully!")
 
 #newAccount()
 
